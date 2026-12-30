@@ -42,11 +42,6 @@
     display: block;
   }
 
-  /* The owner slides in from the right edge, which must not widen the page meanwhile. */
-  .table {
-    overflow-x: clip;
-  }
-
   .table thead {
     position: absolute;
     overflow: hidden;
@@ -77,8 +72,9 @@
   }
 }
 
+/* From the left: on a phone the owner ends at the right edge, and would widen the page from there. */
 @keyframes takeover {
   from {
-    transform: translateX(1.5rem);
+    transform: translateX(-1.5rem);
   }
 }
