@@ -42,6 +42,11 @@
     display: block;
   }
 
+  /* The owner slides in from the right edge, which must not widen the page meanwhile. */
+  .table {
+    overflow-x: clip;
+  }
+
   .table thead {
     position: absolute;
     overflow: hidden;
