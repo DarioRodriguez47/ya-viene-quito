@@ -1,4 +1,4 @@
-"""Every scenario of specs/position-ingestion against real Redis, checked with the OpenAPI file."""
+"""Every position-ingestion scenario against real Redis, checked with the OpenAPI file."""
 
 import asyncio
 from collections.abc import AsyncIterator

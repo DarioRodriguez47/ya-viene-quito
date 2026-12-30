@@ -1,4 +1,4 @@
-"""Every scenario of specs/pipeline-operations against real Redis, checked with the OpenAPI file."""
+"""Every pipeline-operations scenario against real Redis, checked with the OpenAPI file."""
 
 import asyncio
 from collections.abc import AsyncIterator, Callable

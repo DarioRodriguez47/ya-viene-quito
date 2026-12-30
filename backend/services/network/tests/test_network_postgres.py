@@ -1,4 +1,4 @@
-"""Every scenario of specs/transit-network against real PostGIS, checked with the OpenAPI file."""
+"""Every transit-network scenario against real PostGIS, checked with the OpenAPI file."""
 
 from collections.abc import AsyncIterator
 from itertools import pairwise

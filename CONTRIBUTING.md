@@ -2,7 +2,6 @@
 
 ## Antes de escribir código
 
-- Todo cambio empieza como un cambio OpenSpec en `openspec/changes/` y necesita la aprobación de una persona. Ver `AGENTS.md`.
 - `contracts/` es lo único que comparten back end y front end. El código sigue a los contratos, no al revés.
 - Lee `docs/architecture.md` y los registros de `docs/adr/`.
 
@@ -37,7 +36,7 @@ node scripts/checks.mjs integration  # pruebas contra contenedores reales de Red
 
 ## Commits y pull requests
 
-Un commit por tarea, en modo imperativo y en inglés. Un pull request nombra las historias que cubre e
+Un commit por cambio, en modo imperativo y en inglés. Un pull request explica qué cambia e
 incluye el resultado de las comprobaciones.
 
 ## Convenciones de los servicios

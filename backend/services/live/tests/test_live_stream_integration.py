@@ -1,4 +1,4 @@
-"""Every scenario of specs/live-updates against real Redis and a real server.
+"""Every live-updates scenario against real Redis and a real server.
 
 Messages are checked with the schema of contracts/websocket.
 """

@@ -97,5 +97,4 @@ data/                líneas y fondo del mapa, construidos a partir de OpenStree
 infra/               Caddy, roles de Postgres, tablero de Grafana
 load/                prueba de carga k6 y prueba de caída
 scripts/             comprobaciones, compatibilidad de contratos, verificación de traza
-openspec/            cambios en curso y especificaciones cumplidas
 ```
